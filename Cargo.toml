@@ -1,0 +1,16 @@
+[package]
+name = "discord-webview"
+version = "0.1.0"
+edition = "2024"
+build = "build.rs"
+
+[dependencies]
+tao = "0.37"
+tray-icon = "0.26"
+url = "2"
+webbrowser = "1"
+windows-sys = { version = "0.61", features = ["Win32_UI_WindowsAndMessaging"] }
+wry = "0.57"
+
+[build-dependencies]
+winresource = "0.1"
